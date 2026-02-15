@@ -6,5 +6,7 @@ jobs:
     first_job:
         runs-on: ubuntu-latest
         steps:
+        - name: checkout
+          uses: actions/checkout@v6
         - name: welcom msg
           run: echo " Hello to github action"    
